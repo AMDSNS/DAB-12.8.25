@@ -1,0 +1,19 @@
+#Task 1: Variable Declaration and Data Types
+int_var = 3
+float_var = 99.9
+string_var = "Learning"
+Boolean_var = True
+
+print(int_var, type(int_var))
+print(float_var, type(float_var))
+print(string_var, type(string_var))
+print(Boolean_var, type(Boolean_var))
+
+#Task 2: String Manipulation
+string_grocery ="eggs, milk, bread, butter"
+print(string_grocery. upper())
+print(string_grocery. replace("milk", "soy milk"))
+print(string_grocery.split(","))
+string_grocery = string_grocery + ", bacon"
+print(string_grocery)
+
